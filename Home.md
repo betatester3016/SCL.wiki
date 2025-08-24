@@ -1,6 +1,6 @@
-# Welcome to the SCL wiki
+## Welcome to the SCL wiki
 
-## Index
+### Index
 
 [02. Containers and Operators](https://github.com/betatester3016/SCL/wiki/02.-Containers-and-Operators)
 
