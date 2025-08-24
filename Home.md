@@ -9,4 +9,4 @@ This Wiki defines a meta-language "symbolic language structure" for representing
 
 [01. Containers and Operators](https://github.com/betatester3016/SCL/wiki/01.-Containers-and-Operators)
 
-[02. Variable and Instruction Sets](https://github.com/betatester3016/SCL/wiki/02.-Variable-and-Instruction-Sets)
+[02. Variable and Instruction Sets](https://github.com/betatester3016/SCL/wiki/02.-Variables-and-Instruction-Sets)
