@@ -1,6 +1,6 @@
-### Welcome to the SCL wiki
+### Overview
 
-This wiki contains blah blah
+This Wiki defines a meta-language "symbolic language structure" for representing abstract, emotional, behavioral, or computational content using a compact nested container syntax for use with an AI.
 
 
 ### Index
