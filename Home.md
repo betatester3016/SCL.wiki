@@ -8,6 +8,8 @@ By combining a few simple rules with variables, containers, operators, labels, a
 
 For best results, it is recommended to read the chapters in order (1 → 2 → 3) to build familiarity with the language.
 
+The learning curve is intentionally low — the entire Wiki can be read in about 20 minutes, and most people will pick up the structure quickly.
+
 ### Index
 
 [Home](https://github.com/betatester3016/SCL/wiki)
