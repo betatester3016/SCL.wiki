@@ -5,7 +5,7 @@ This Wiki defines a meta-language "symbolic language structure" for representing
 
 ### Index
 
-[01 Welcome to the Symbolic Container La](https://github.com/betatester3016/SCL/wiki/01-Welcome-to-the-Symbolic-Container-Language-(SCL))
+[01 Welcome to the Symbolic Container Language (SCL)](https://github.com/betatester3016/SCL/wiki/01-Welcome-to-the-Symbolic-Container-Language-(SCL))
 
 [02. Containers and Operators](https://github.com/betatester3016/SCL/wiki/02.-Containers-and-Operators)
 
