@@ -1,4 +1,7 @@
-## Welcome to the SCL wiki
+### Welcome to the SCL wiki
+
+This wiki contains blah blah
+
 
 ### Index
 
