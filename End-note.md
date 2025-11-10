@@ -24,6 +24,12 @@ Both systems emphasize structural clarity and explicit intent, letting you build
 
 Using the meta-prompt framework with SCL’s nested containers provides a powerful way to create instructions, decision trees, or emotional reasoning processes for chatbots or symbolic AI. The frameworks work together to compress complex ideas into clear, actionable steps—making conversations, scripts, and behavioral logic both flexible and consistent.
 
+### Why Structured Prompts Matter
+
+Both frameworks make it possible to collaborate with AI intelligently, replacing shortcuts and “magic words” with structure and context that adapts to any task. Whether you’re writing, planning, brainstorming, or coding, clarity and organization beat clever wording every time.
+
+Combining meta-prompting with SCL not only improves efficiency and understanding for chatbots, but also helps people communicate their needs in a way that’s easy to read, trace, and adapt.
+
 ### Practical Examples
 
 **Example 1: Time-Management Advice**
@@ -58,9 +64,3 @@ SCL mapping:
 ``` [{<character>} + {<emotion>} + {<story arc>}] = <narrative map> ```
 
 Complex connections are captured in a way that can be expanded or reused easily.
-
-### Why Structured Prompts Matter
-
-Both frameworks make it possible to collaborate with AI intelligently, replacing shortcuts and “magic words” with structure and context that adapts to any task. Whether you’re writing, planning, brainstorming, or coding, clarity and organization beat clever wording every time.
-
-Combining meta-prompting with SCL not only improves efficiency and understanding for chatbots, but also helps people communicate their needs in a way that’s easy to read, trace, and adapt.
