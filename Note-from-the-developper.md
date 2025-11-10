@@ -16,7 +16,7 @@ This structure turns the AI into a more capable **collaborator**, producing resu
 
 ### How Symbolic Container Logic (SCL) Relates
 
-Symbolic Container Logic (SCL) uses container symbols; such as brackets and braces—to represent emotions, operations, logic flows, and groups. The syntax resembles mathematical or programming notation, allowing information to be organized and compressed for quick reasoning, memory encoding, and narrative mapping. For example, atomic units (<trust>), clause containers ((<hug> + <time>) = <comfort>), and logic blocks (IF [<input> = ∅] THEN [:wait + :signal]) each help make abstract ideas understandable.
+Symbolic Container Logic (SCL) uses container symbols such as brackets and braces, to represent emotions, operations, logic flows, and groups. The syntax resembles mathematical or programming notation, allowing information to be organized and compressed for quick reasoning, memory encoding, and narrative mapping. For example, atomic units (<trust>), clause containers ((<hug> + <time>) = <comfort>), and logic blocks (IF [<input> = ∅] THEN [:wait + :signal]) each help make abstract ideas understandable.
 
 Both systems emphasize structural clarity and explicit intent, allowing for building prompts and decision routines that are both precise and easy to use.
 
