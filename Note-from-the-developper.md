@@ -22,7 +22,7 @@ Both systems emphasize structural clarity and explicit intent, allowing for buil
 
 ### Combining the Two Frameworks
 
-Using the meta-prompt framework with SCL’s nested containers provides a powerful way to create instructions, decision trees, or emotional reasoning processes for AI. The frameworks work together to compress complex ideas into clear, actionable steps—making conversations, scripts, and behavioral logic both flexible and consistent.
+Using the meta-prompt framework with SCL’s nested containers provides a powerful way to create instructions, decision trees, or emotional reasoning processes for AI. The frameworks work together to compress complex ideas into clear, actionable steps; making conversations, scripts, and behavioral logic both flexible and consistent.
 
 ### Why Structured Prompts Matter
 
