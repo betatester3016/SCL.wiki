@@ -19,3 +19,5 @@ The learning curve is intentionally low — the entire Wiki can be read in about
 [02. Variable and Instruction Sets](https://github.com/betatester3016/SCL/wiki/02.-Variables-and-Instruction-Sets)
 
 [03. Examples](https://github.com/betatester3016/SCL/wiki/03.-Examples)
+
+[Note from the developer](https://github.com/betatester3016/SCL/wiki/Note-from-the-developper) 
